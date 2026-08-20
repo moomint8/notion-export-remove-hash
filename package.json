@@ -1,0 +1,21 @@
+{
+  "name": "notion-export-remove-hash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "노션 하위 페이지 포함 export 시 파일명에 붙는 해시값을 제거하고 _yymmdd 형식으로 변경하는 도구",
+  "main": "rename.js",
+  "scripts": {
+    "start": "node rename.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moomint8/notion-export-remove-hash.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/moomint8/notion-export-remove-hash/issues"
+  },
+  "homepage": "https://github.com/moomint8/notion-export-remove-hash#readme"
+}
